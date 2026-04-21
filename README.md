@@ -1,3 +1,5 @@
+Youtube: https://youtu.be/oJ6klHBptoo
+
 # Secure E-Commerce Data Pipeline & SQL Security
 
 [cite_start]Bu proje, Kaggle üzerindeki "Brazilian E-Commerce Public Dataset by Olist" verisetini kullanarak uçtan uca güvenli bir veri işleme hattı oluşturmayı amaçlar. [cite: 1]
